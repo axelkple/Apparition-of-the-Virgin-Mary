@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apparition of the Virgin Mary</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+    <link rel="stylesheet" type="text/css" href="styles/style.css">
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Apparition of the Virgin Mary </h1>
+        <div class="header-controls">
+            <button class="btn btn-accent" id="btn-add-manual">＋ Add Marker</button>
+            <button class="btn" id="btn-toggle-sidebar">☰ All Markers</button>
+            <button class="btn btn-danger" id="btn-clear-all">✕ Clear All</button>
+        </div>
+    </header>
+
+    <!-- Map -->
+    <div id="map"></div>
+
+    <!-- Hint -->
+    <div id="hint">Click anywhere on the map to drop a marker</div>
+
+    <!-- Sidebar -->
+    <div id="sidebar">
+        <div class="sidebar-header">
+            <h2>Markers</h2>
+            <button class="btn" id="btn-close-sidebar">✕</button>
+        </div>
+        <div class="sidebar-list" id="sidebar-list">
+            <div class="sidebar-empty">No markers yet.<br />Click the map or use<br />"Add Marker" to get started.</div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal-overlay">
+        <div id="modal">
+            <h2>Pin this location</h2>
+            <div class="form-group">
+                <label>Title</label>
+                <input type="text" id="input-title" placeholder="e.g. Eiffel Tower" maxlength="60" />
+            </div>
+            <div class="form-group">
+                <label>Description</label>
+                <textarea id="input-desc" placeholder="Add a note about this place…"></textarea>
+            </div>
+            <div class="form-group">
+                <label>Latitude</label>
+                <input type="number" id="input-lat" step="0.00001" />
+            </div>
+            <div class="form-group">
+                <label>Longitude</label>
+                <input type="number" id="input-lng" step="0.00001" />
+            </div>
+            <div class="form-group">
+                <label>Pin Colour</label>
+                <div class="color-row" id="color-row"></div>
+            </div>
+            <div class="modal-actions">
+                <button class="btn" id="btn-modal-cancel">Cancel</button>
+                <button class="btn btn-accent" id="btn-modal-save">Save Pin</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+<script src="Js/index.js"></script>
+</body>
+
+</html>
